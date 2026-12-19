@@ -13,6 +13,6 @@ jobs:
 
       - name: Build (iOS Simulator, unsigned)
         run: >
-          xcodebuild -project budget.xcodeproj -target budget
+          xcodebuild -project budget.xcodeproj -scheme budget
           -destination 'generic/platform=iOS Simulator'
           CODE_SIGNING_ALLOWED=NO build
